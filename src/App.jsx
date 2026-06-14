@@ -66,7 +66,7 @@ function Nav() {
     { href: "#reserve", label: "Reserve" },
   ];
   return (
-    <header className="sticky top-0 z-50 backdrop-blur-md bg-background/80 border-b border-border">
+    <header className="top-0 z-50 backdrop-blur-md bg-background/80 border-b border-border">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
         <a href="#top" className="flex items-center gap-2 font-display font-black text-lg">
           <span className="grid place-items-center h-9 w-9 rounded-full bg-brand-red text-white shrink-0">C</span>
